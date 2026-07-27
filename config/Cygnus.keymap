@@ -19,7 +19,7 @@
         compatible = "zmk,combos";
 
         BT {
-            bindings = <&mo 2>;
+            bindings = <&mo 6>;
             key-positions = <16 28 42>;
         };
     };
@@ -60,8 +60,8 @@
             bindings = <
 &kp Q      &kp K         &kp N         &kp D      &kp X                                             &kp SEMI   &kp FSLH  &kp I  &kp O    &kp W
 &kp C      &kp R         &kp S         &kp T      &kp G      &kp PRINTSCREEN      &kp INT_MUHENKAN  &kp COMMA  &kp E     &kp A  &kp U    &kp H
-&kp Z      &kp B         &kp V         &kp P      &kp J      &lt 3 LBRC           &kp INT_HENKAN    &kp DOT    &kp Y     &kp F  &lt 4 L  &lt 5 M
-&kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &kp LSHFT  &lt 1 TAB  &kp SPACE            &lt 2 INS         &lt 4 RET                            &mt DEL ESC
+&kp Z      &kp B         &kp V         &kp P      &kp J      &lt 3 BSPC           &kp INT_HENKAN    &kp DOT    &kp Y     &kp F  &lt 4 L  &lt 5 M
+&kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &kp LSHFT  &lt 1 TAB  &kp SPACE            &lt 2 INS         &lt 1 RET                            &mt DEL ESC
             >;
 
             sensor-bindings = <&ROTATE SCRL_DOWN SCRL_UP>;
@@ -69,19 +69,19 @@
 
         NUM {
             bindings = <
-&kp LEFT_BRACE  &kp RIGHT_BRACE  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp UNDER                                      &kp EQUAL   &kp KP_MINUS  &kp N0  &kp N1  &kp KP_PLUS
-&kp GRAVE       &kp BSLH         &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp APOS      &kp KP_NUM      &kp KP_MULTIPLY  &kp COMMA   &kp N2        &kp N3  &kp N4  &kp N5
-&kp LS(GRAVE)   &kp LS(BSLH)     &kp LESS_THAN         &kp GREATER_THAN       &kp LS(APOS)  &kp INT_RO      &kp KP_DIVIDE    &kp KP_DOT  &kp N6        &kp N7  &kp N8  &kp N9
-&trans          &trans           &trans                &trans                 &trans        &trans          &trans           &trans                                    &kp KP_ENTER
+&mt PERCENT PLUS   &mt DOLLAR EQUAL  &mt RBRC STAR  &mt TILDE2 LPAR  &mt LBRC HASH                                                &kp UNDER   &kp KP_MINUS  &kp N0  &kp N1  &kp KP_PLUS
+&kp DOUBLE_QUOTES  &kp APOS          &kp RBKT       &kp NON_US_HASH  &kp LBKT       &kp KP_NUM                   &kp KP_MULTIPLY  &kp INT6    &kp N2        &kp N3  &kp N4  &kp N5
+&kp MINUS          &kp LS(INT_YEN)   &kp INT1       &kp LS(INT1)     &kp INT_YEN    &mt LG(MINUS) LG(UNDER)      &kp KP_DIVIDE    &kp KP_DOT  &kp N6        &kp N7  &kp N8  &kp N9
+&trans             &trans            &trans         &trans           &trans         &trans                       &trans           &trans                                    &kp KP_ENTER
             >;
         };
 
         ARROW {
             bindings = <
-&kp ESCAPE      &kp LC(LS(TAB))         &kp UP_ARROW    &kp LC(TAB)              &none                        &none   &kp LC(X)  &none         &none      &none
-&kp HOME        &kp LEFT_ARROW          &kp DOWN_ARROW  &kp RIGHT_ARROW          &kp END  &none       &none   &none   &kp UP     &kp LEFT      &kp RIGHT  &none
-&kp LEFT_SHIFT  &kp LG(LS(LEFT_ARROW))  &none           &kp LG(LS(RIGHT_ARROW))  &none    &none       &none   &none   &kp DOWN   &kp LS(LEFT)  &none      &none
-&sk LCTRL       &sk LALT                &sk LGUI        &sk LSHIFT               &trans   &trans      &trans  &trans                                      &none
+&kp LS(RBKT)  &kp LS(NUHS)  &kp N8     &kp N9      &none                           &kp Z   &kp LC(X)  &kp V         &kp M      &kp Y
+&kp APOS      &kp APOS      &kp RBKT   &kp NUHS    &kp END  &none          &kp F   &kp C   &kp UP     &kp LEFT      &kp RIGHT  &none
+&kp EQUAL     &kp EQUAL     &kp COMMA  &kp DOT     &none    &none          &kp H   &kp A   &kp DOWN   &kp LS(LEFT)  &none      &none
+&sk LCTRL     &sk LALT      &sk LGUI   &sk LSHIFT  &trans   &kp LSHFT      &trans  &trans                                      &none
             >;
 
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;
