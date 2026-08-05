@@ -80,7 +80,7 @@
             bindings = <
 &trans     &trans    &trans    &trans  &trans                           &kp LC(Z)  &kp LC(X)     &kp LC(V)     &kp LC(M)   &kp LC(Y)
 &trans     &trans    &trans    &trans  &trans  &trans        &kp LC(F)  &kp LC(C)  &kp LEFT      &kp DOWN      &kp UP      &kp RIGHT
-&trans     &trans    &trans    &trans  &trans  &kp BSPC      &kp LC(H)  &kp LC(A)  &kp LS(DOWN)  &kp LS(LEFT)  &kp LS(UP)  &kp LS(RIGHT)
+&trans     &trans    &trans    &trans  &trans  &kp BSPC      &kp LC(H)  &kp LC(A)  &kp LS(LEFT)  &kp LS(DOWN)  &kp LS(UP)  &kp LS(RIGHT)
 &sk LCTRL  &sk LALT  &sk LGUI  &trans  &trans  &trans        &trans     &trans                                             &trans
             >;
 
