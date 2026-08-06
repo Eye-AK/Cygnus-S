@@ -60,7 +60,7 @@
             bindings = <
 &kp Q      &kp K         &kp N         &kp D      &kp X                                                  &kp SEMI   &kp FSLH  &kp I  &kp O               &kp W
 &kp C      &kp R         &kp S         &kp T      &kp G      &kp PRINTSCREEN      &kp LANG2              &kp COMMA  &kp E     &kp A  &kp U               &kp H
-&kp Z      &kp B         &kp V         &kp P      &kp J      &lt 3 BSPC           &kp LANG1              &kp DOT    &kp Y     &kp F  &lt_to_layer_0 4 L  &lt_to_layer_0 5 M
+&kp Z      &kp B         &kp V         &kp P      &kp J      &lt 3 LANG5          &kp LANG1              &kp DOT    &kp Y     &kp F  &lt_to_layer_0 4 L  &lt_to_layer_0 5 M
 &kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &kp LSHFT  &lt 1 TAB  &kp SPACE            &lt_to_layer_0 2 INT4  &lt 1 RET                                       &mt DEL ESC
             >;
 
