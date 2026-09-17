@@ -69,19 +69,19 @@
 
         NUM {
             bindings = <
-&mt PERCENT PLUS   &mt DOLLAR EQUAL  &mt RBRC STAR  &mt TILDE2 LPAR  &mt LBRC HASH                                                &kp UNDER     &kp KP_MINUS  &kp N0  &kp N1  &kp KP_PLUS
-&kp DOUBLE_QUOTES  &kp APOS          &kp RBKT       &kp NON_US_HASH  &kp LBKT       &kp KP_NUM                   &kp KP_MULTIPLY  &kp KP_COMMA  &kp N2        &kp N3  &kp N4  &kp N5
-&kp CARET          &kp LS(INT_YEN)   &kp INT1       &kp LS(INT1)     &kp INT_YEN    &mt LG(MINUS) LG(UNDER)      &kp KP_DIVIDE    &kp KP_DOT    &kp N6        &kp N7  &kp N8  &kp N9
-&trans             &trans            &trans         &trans           &trans         &trans                       &trans           &trans                                      &kp KP_ENTER
+&mt PERCENT PLUS   &mt DOLLAR EQUAL  &mt RBRC STAR  &mt TILDE2 LPAR  &mt LBRC HASH                                                &kp UNDER  &kp KP_MINUS  &kp N0  &kp N1  &kp KP_PLUS
+&kp DOUBLE_QUOTES  &kp APOS          &kp RBKT       &kp NON_US_HASH  &kp LBKT       &kp KP_NUM                   &kp KP_MULTIPLY  &kp KP_N1  &kp N2        &kp N3  &kp N4  &kp N5
+&kp CARET          &kp LS(INT_YEN)   &kp INT1       &kp LS(INT1)     &kp INT_YEN    &mt LG(MINUS) LG(UNDER)      &kp KP_DIVIDE    &kp KP_N0  &kp N6        &kp N7  &kp N8  &kp N9
+&trans             &trans            &trans         &trans           &trans         &trans                       &trans           &trans                                   &kp KP_ENTER
             >;
         };
 
         ARROW {
             bindings = <
-&trans     &trans    &trans    &trans  &trans                           &kp LC(Z)  &kp LC(X)     &kp LC(V)     &kp LC(M)   &kp LC(Y)
-&trans     &trans    &trans    &trans  &trans  &trans        &kp LC(F)  &kp LC(C)  &kp LEFT      &kp DOWN      &kp UP      &kp RIGHT
-&trans     &trans    &trans    &trans  &trans  &kp BSPC      &kp LC(H)  &kp LC(A)  &kp LS(LEFT)  &kp LS(DOWN)  &kp LS(UP)  &kp LS(RIGHT)
-&sk LCTRL  &sk LALT  &sk LGUI  &trans  &trans  &trans        &trans     &trans                                             &trans
+&trans     &trans    &trans    &trans  &trans                           &kp LC(Z)  &kp LC(X)  &kp UP    &kp LC(V)  &kp LC(Y)
+&trans     &trans    &trans    &trans  &trans  &trans        &kp LC(F)  &kp LC(C)  &kp LEFT   &kp DOWN  &kp RIGHT  &kp LSHIFT
+&trans     &trans    &trans    &trans  &trans  &kp BSPC      &kp LC(H)  &kp LC(A)  &kp LC(M)  &kp LGUI  &kp LALT   &kp LCTRL
+&sk LCTRL  &sk LALT  &sk LGUI  &trans  &trans  &trans        &trans     &trans                                     &trans
             >;
 
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;
